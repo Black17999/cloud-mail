@@ -47,3 +47,7 @@ new_sqlite_classes = ["MailHub"]
 
 [build]
 command = "pnpm --prefix ../mail-vue install && pnpm --prefix ../mail-vue run build"
+
+# Production-only config for this fork: Workers Builds deploys with this file
+# (wrangler deploy -c wrangler.prod.toml). Upstream wrangler.toml stays untouched
+# so fork syncs never conflict.
